@@ -7,13 +7,12 @@ on:
 
 jobs:
   update-readme:
-    name: Update this repo's README
+    name: WakaReadme DevMetrics
     runs-on: ubuntu-latest
     steps:
-      - uses: athul/waka-readme@master
+      - uses: athul/waka-readme@master # this action name
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-          GH_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
           BLOCKS: "⬜🟨🟩"
           SHOW_OS: "True"
           SHOW_PROJECTS: "True"
