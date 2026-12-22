@@ -119,7 +119,9 @@ cmd-shift-v or ctrl-shift-v	Open preview-- > -->
 
 ### ![](https://komarev.com/ghpvc/?username=tham9500&style=for-the-badge&label=VISITOR)
 
-<!--START_SECTION:waka-->
+### ⏱️ &nbsp;Coding Time (WakaTime + [Hackatime](https://hackatime.hackclub.com))
+
+<!--START_SECTION:coding-->
 
 ```txt
 From: 20 March 2023 - To: 31 October 2026
@@ -138,17 +140,7 @@ Groovy                 26 hrs 42 mins        ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 JavaScript             24 hrs 18 mins        ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜   00.73 %
 ```
 
-<!--END_SECTION:waka-->
-
-### ⏱️ &nbsp;[Hackatime](https://hackatime.hackclub.com) (Last 7 Days)
-
-<!--START_SECTION:hackatime-->
-
-```txt
-Waiting for the first update
-```
-
-<!--END_SECTION:hackatime-->
+<!--END_SECTION:coding-->
 
 ### 💬 &nbsp;Connect Me
 
