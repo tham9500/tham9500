@@ -140,6 +140,16 @@ JavaScript             24 hrs 18 mins        ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 
 <!--END_SECTION:waka-->
 
+### ⏱️ &nbsp;[Hackatime](https://hackatime.hackclub.com) (Last 7 Days)
+
+<!--START_SECTION:hackatime-->
+
+```txt
+Waiting for the first update
+```
+
+<!--END_SECTION:hackatime-->
+
 ### 💬 &nbsp;Connect Me
 
 <p>
