@@ -9,7 +9,7 @@ on:
         default: false
   schedule:
     # offset from the summary cards workflow (minute 0) so they don't push together
-    - cron: "30 */4 * * *"
+    - cron: "0 */2 * * *"
 
 permissions:
   contents: write
