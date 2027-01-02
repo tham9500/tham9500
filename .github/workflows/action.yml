@@ -1,3 +1,39 @@
+# name: Coding Time Readme
+
+# on:
+#   workflow_dispatch:
+#     inputs:
+#       force:
+#         description: Update even if the new total is much lower than the current one
+#         type: boolean
+#         default: false
+#   schedule:
+#     # offset from the summary cards workflow (minute 0) so they don't push together
+#     - cron: "0 */2 * * *"
+
+# permissions:
+#   contents: write
+
+# jobs:
+#   update-readme:
+#     name: Update coding time graph
+#     runs-on: ubuntu-latest
+#     steps:
+#       - uses: actions/checkout@v4
+#       - name: Draw graph
+#         env:
+#           # from https://hackatime.hackclub.com/my/settings
+#           HACKATIME_API_KEY: ${{ secrets.HACKATIME_API_KEY }}
+#           FORCE: ${{ inputs.force }}
+#         run: python3 .github/scripts/coding_time.py
+#       - name: Commit
+#         run: |
+#           git diff --quiet README.md && exit 0
+#           git config user.name "github-actions[bot]"
+#           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+#           git commit -m "Update coding time stats" README.md
+#           git pull --rebase
+#           git push
 name: Coding Time Readme
 
 on:
@@ -7,8 +43,8 @@ on:
         description: Update even if the new total is much lower than the current one
         type: boolean
         default: false
+
   schedule:
-    # offset from the summary cards workflow (minute 0) so they don't push together
     - cron: "0 */2 * * *"
 
 permissions:
@@ -18,19 +54,24 @@ jobs:
   update-readme:
     name: Update coding time graph
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+
       - name: Draw graph
         env:
-          # from https://hackatime.hackclub.com/my/settings
           HACKATIME_API_KEY: ${{ secrets.HACKATIME_API_KEY }}
           FORCE: ${{ inputs.force }}
         run: python3 .github/scripts/coding_time.py
+
       - name: Commit
         run: |
           git diff --quiet README.md && exit 0
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update coding time stats" README.md
+
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ secrets.GIT_EMAIL }}"
+
+          git add README.md
+          git commit -m "Update coding time stats"
           git pull --rebase
           git push
